@@ -14,18 +14,18 @@ Part 1: Answer the questions:
 1. Look at `index.html`, what do you think `<ul>` and `<li>` do?
 
 2. Where are the images located? Write the path:  
-
+static/images
 
 3. Fill in the comments below about what each folder is for:
 ```text
 flask-show-and-tell/
-├── app.py              # 
-├── requirements.txt    # 
-├── static/             #
-│   └── images/         # 
-└── templates/          #
-    ├── index.html      # 
-    └── mspaulino.html  # 
+├── app.py              # sending the user ti the correct page
+├── requirements.txt    # flask doesnt work without this
+├── static/             # making sure the images dont change?
+│   └── images/         # the actual images
+└── templates/          # requests requires the htmls to be in a folder to reach
+    ├── index.html      # map to all the indexes
+    └── mspaulino.html  # code for the show&tell site
 ```
 
 # Part 1: Create routes

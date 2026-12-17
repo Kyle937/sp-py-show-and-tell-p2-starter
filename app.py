@@ -1,9 +1,11 @@
-from flask import Flask, render_template
+from flask import Flask, render_template, request
+#args is a dictionary
 
 app = Flask(__name__)
-
-# TODO: Add a route for the index template:
-
-
-# TODO: Add a route for Ms. Paulino's template:
-
+@app.route("/")
+def index():
+    return render_template("index.html")
+def mspaulino():
+    return render_template("mspaulino.html")
+def Kyle():
+    return render_template("Kyle.html")
