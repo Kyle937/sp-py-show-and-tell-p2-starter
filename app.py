@@ -9,3 +9,4 @@ def mspaulino():
     return render_template("mspaulino.html")
 def Kyle():
     return render_template("Kyle.html")
+#Chokokutai
